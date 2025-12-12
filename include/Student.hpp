@@ -1,7 +1,8 @@
 #pragma once
 #include <string>
 
-class Student {
+class Student
+{
 private:
     int rollNo;
     std::string name;
