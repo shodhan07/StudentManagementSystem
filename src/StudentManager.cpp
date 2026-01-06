@@ -74,7 +74,7 @@ bool StudentManager::deleteStudent(int rollNo) {
         return false;
     }
     students.erase(students.begin() + index);
-    std::cout << "Student deleted successfully.\n";
+    std::cout << "Student deleted.\n";
     return true;
 }
 
